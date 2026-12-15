@@ -1,0 +1,47 @@
+1. Nombre del script ejecutado:
+02-blast.sbatch
+
+2. Comando utilizado para enviarlo a la cola:
+busqueda=$(sbatch --parsable 02-blast.sbatch)
+
+3. Identificador del trabajo (JobID):
+13
+
+4. Salida obtenida al consultar el estado del trabajo:
+JobId=13 JobName=blast
+   UserId=hpc(1002) GroupId=hpc(1002) MCS_label=N/A
+   Priority=1 Nice=0 Account=(null) QOS=(null)
+   JobState=COMPLETED Reason=None Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:00 TimeLimit=00:02:00 TimeMin=N/A
+   SubmitTime=2026-12-15T18:46:44 EligibleTime=2026-12-15T18:46:44
+   AccrueTime=2026-12-15T18:46:44
+   StartTime=2026-12-15T18:46:44 EndTime=2026-12-15T18:46:44 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-15T18:46:44 Scheduler=Backfill
+   Partition=docencia AllocNode:Sid=localhost:914
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=aula01
+   BatchHost=aula01
+   NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=1,mem=1M,node=1,billing=1
+   AllocTRES=cpu=2,node=1,billing=2
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=1 MinMemoryNode=0 MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Exclusive=NODE Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/home/hpc/practica/02-blast.sbatch
+   SubmitLine=sbatch --parsable 02-blast.sbatch
+   WorkDir=/home/hpc/practica
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/home/hpc/practica/blast-13.out
+   TresPerTask=cpu=1
+
+5. Contenido de la salida generada por el trabajo:
+- blast-13.out:
+Resultado: resultados/hits-13.tsv
+Número de alineamientos: 2
+
+- resultados/hits-13.tsv:
+consulta_docente	referencia_objetivo	100.000	180	1.24e-93	325
+consulta_docente	referencia_objetivo	100.000	12	0.020	22.9
